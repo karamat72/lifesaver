@@ -1,0 +1,6 @@
+{
+  "name": "LIFESAVER – Blood Donation & Healthcare Support Network",
+  "description": "A complete blood donation, emergency blood request, hospital directory, and community healthcare support platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
